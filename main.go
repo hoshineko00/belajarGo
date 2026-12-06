@@ -1,17 +1,18 @@
 package main
 
-import "fmt"
+import (
+	"fmt"
+	"strings"
+)
 
 var nama string
 
 func main() {
-	fmt.Print("Nama pertama: ")
-	fmt.Scanln(&nama)
-
-	fmt.Println("Isi nama sekarang:", nama)
-
-	fmt.Print("Nama kedua: ")
-	fmt.Scanln(&nama)
-
-	fmt.Println("Isi nama sekarang:", nama)
+	fmt.Print("Massukan nama kamu: ")
+	fmt.Scan(&nama)
+	if strings.ToLower(nama) == "primus" {
+		fmt.Println("Selamat datang, Primus!")
+	} else {
+		fmt.Println("Maaf, kamu ditolak.")
+	}
 }
